@@ -2,9 +2,9 @@
 
 **Fast, memory-efficient linkage disequilibrium (LD) decay analysis**
 </br></br>
-![NEW](https://img.shields.io/badge/★-NEW-brightgreen?style=flat-square) The <i><b>[PopLDdecay2 article](https://doi.org/10.1002/imt2.70211)</b></i> will be published in <b> [iMeta](https://doi.org/10.1002/imt2.70211)</b>, please cite this new article if possible
-</br>DOI:[10.1002/imt2.70211](https://doi.org/10.1002/imt2.70211) 
-</br></br>
+![NEW](https://img.shields.io/badge/★-NEW-brightgreen?style=flat-square) The <i><b>[PopLDdecay2 article](https://doi.org/10.1002/imt2.70211)</b></i> has been published in <b>[iMeta](https://doi.org/10.1002/imt2.70211)</b>. Please cite this new article if possible.
+<br> PMID: [43214282](https://pubmed.ncbi.nlm.nih.gov/43214282/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   PMCID: [PMC13882726](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882726/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  DOI: [10.1002/imt2.70211](https://doi.org/10.1002/imt2.70211) 
+<br><br>
 
 [中文](README.cn.md) | [Input and output formats](doc/FORMAT.md) | [Reproduction scripts](RunTest/README.txt) |
 

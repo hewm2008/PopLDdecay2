@@ -3,7 +3,7 @@
 <b>PopLDdecay2：超快、省内存的连锁不平衡（LD）衰减分析工具</b>
 </br></br>
 The <i><b>[PopLDdecay2 文章](https://doi.org/10.1002/imt2.70211)</b></i> 将发表于 <b> [iMeta](https://doi.org/10.1002/imt2.70211)</b>, please cited this 新文章 if possible
-</br>DOI:[10.1002/imt2.70211](https://doi.org/10.1002/imt2.70211) 
+<br> PMID: [43214282](https://pubmed.ncbi.nlm.nih.gov/43214282/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   PMCID: [PMC13882726](https://pmc.ncbi.nlm.nih.gov/articles/PMC13882726/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  DOI: [10.1002/imt2.70211](https://doi.org/10.1002/imt2.70211) 
 </br></br>
 
 [English](README.md) | [输入输出格式](doc/FORMAT.cn.md) | [复现脚本](RunTest/README.txt)
